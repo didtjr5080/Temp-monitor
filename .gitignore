@@ -1,0 +1,72 @@
+# Firebase / secrets
+serviceAccountKey.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Keep example credentials/templates
+!serviceAccountKey.example.json
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller outputs
+build/
+dist/
+*.spec
+
+# Local logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.code-workspace
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Android / Gradle outputs
+app/**/build/
+app/.gradle/
+app/**/.gradle/
+app/local.properties
+app/**/local.properties
+
+# Android generated signing and packaged artifacts
+app/**/*.apk
+app/**/*.aab
+app/**/*.ap_
+app/**/*.dex
+app/**/*.class
+
+# Firebase client config can expose project identifiers/API keys.
+# Commit only if you intentionally want the Android app config public.
+app/**/google-services.json
+
+# Gradle wrapper is usually committed, so do not ignore:
+!app/gradlew
+!app/gradlew.bat
+!app/gradle/wrapper/gradle-wrapper.jar
+!app/gradle/wrapper/gradle-wrapper.properties
